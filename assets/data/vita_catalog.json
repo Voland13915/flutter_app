@@ -1,0 +1,145 @@
+{
+  "categories": [
+    {
+      "id": "vita_disney",
+      "title": "Vita Disney",
+      "image": "assets/images/vita_disney.png",
+      "subs": [
+        {"id": "vita_disney_sub1", "title": "Vita Disney яблоко", "image": "assets/images/vita/vitadisney_sub1.png", "description": "Ингредиенты: яблочный сок\nСрок годности: 18 мес."},
+        {"id": "vita_disney_sub2", "title": "Vita Disney яблоко-виноград", "image": "assets/images/vita/vitadisney_sub2.png", "description": "Ингредиенты: яблочный сок, виноградный сок\nСрок годности: 18 мес."},
+        {"id": "vita_disney_sub3", "title": "Vita Disney мультифрукт", "image": "assets/images/vita/vitadisney_sub3.png", "description": "Ингредиенты: апельсиновый, мандаринный, ананасовый, манговый, банан, лимонный, маракуй соки\nСрок годности: 18 мес."},
+        {"id": "vita_disney_sub4", "title": "Vita Disney апельсин", "image": "assets/images/vita/vitadisney_sub4.png", "description": "Ингредиенты: апельсиновый сок\nСрок годности: 18 мес."},
+        {"id": "vita_disney_sub5", "title": "Vita Disney томат", "image": "assets/images/vita/vitadisney_sub5.png", "description": "Ингредиенты: томатный сок\nСрок годности: 18 мес."},
+        {"id": "vita_disney_sub6", "title": "Vita Disney персик", "image": "assets/images/vita/vitadisney_sub6.png", "description": "Ингредиенты: персиковое пюре\nСрок годности: 18 мес."},
+        {"id": "vita_disney_sub7", "title": "Vita Disney персик-манго", "image": "assets/images/vita/vitadisney_sub7.png", "description": "Ингредиенты: персиковое пюре, пюре манго\nСрок годности: 18 мес."},
+        {"id": "vita_disney_sub8", "title": "Vita Disney банан и клубника", "image": "assets/images/vita/vitadisney_sub8.png", "description": "Ингредиенты: бананово-клубничное пюре\nСрок годности: 18 мес."}
+      ]
+    },
+
+    {
+      "id": "vita_0250",
+      "title": "Vita 0.250Л",
+      "image": "assets/images/vita_0250.png",
+      "subs": [
+        {"id":"vita_0250_sub1","title":"Vita яблоко","image":"assets/images/vita/vita0250l_sub1.png","description":"Ингредиенты: яблочный сок\nСрок годности: 24 мес."},
+        {"id":"vita_0250_sub2","title":"Vita томат","image":"assets/images/vita/vita0250l_sub2.png","description":"Ингредиенты: томатный сок\nСрок годности: 36 мес."},
+        {"id":"vita_0250_sub3","title":"Vita апельсин","image":"assets/images/vita/vita0250l_sub3.png","description":"Ингредиенты: апельсиновый сок\nСрок годности: 24 мес."},
+        {"id":"vita_0250_sub4","title":"Vita мультифрукт","image":"assets/images/vita/vita0250l_sub4.png","description":"Ингредиенты: апельсиновый, мандаринный, ананасовый, манговый, банан, лимонный, маракуй соки\nСрок годности: 24 мес."},
+        {"id":"vita_0250_sub5","title":"Vita гранат","image":"assets/images/vita/vita0250l_sub5.png","description":"Ингредиенты: гранатовый сок\nСрок годности: 18 мес."},
+        {"id":"vita_0250_sub6","title":"Vita банан-клубника","image":"assets/images/vita/vita0250l_sub6.png","description":"Ингредиенты: бананово-клубничное пюре\nСрок годности: 24 мес."},
+        {"id":"vita_0250_sub7","title":"Vita манго","image":"assets/images/vita/vita0250l_sub7.png","description":"Ингредиенты: манговое пюре\nСрок годности: 24 мес."},
+        {"id":"vita_0250_sub8","title":"Vita ананас","image":"assets/images/vita/vita0250l_sub8.png","description":"Ингредиенты: ананасовый сок\nСрок годности: 24 мес."},
+        {"id":"vita_0250_sub9","title":"Vita персик","image":"assets/images/vita/vita0250l_sub9.png","description":"Ингредиенты: персиковое пюре\nСрок годности: 24 мес."},
+        {"id":"vita_0250_sub10","title":"Vita чёрная смородина-яблоко","image":"assets/images/vita/vita0250l_sub10.png","description":"Ингредиенты: яблоко-черносмородиновый сок\nСрок годности: 18 мес."},
+        {"id":"vita_0250_sub11","title":"Vita абрикос","image":"assets/images/vita/vita0250l_sub11.png","description":"Ингредиенты: абрикосовое пюре\nСрок годности: 24 мес."}
+      ]
+    },
+    {
+      "id": "vita_1l",
+      "title": "VITA 1Л",
+      "image": "assets/images/vita_1l.png",
+      "subs": [
+        {"id":"vita_1l_sub1","title":"Vita яблоко","image":"assets/images/vita/vita1l_sub1.png","description":"Ингредиенты: яблочный сок\nСрок годности: 18 мес."},
+        {"id":"vita_1l_sub2","title":"Vita яблоко-виноград","image":"assets/images/vita/vita1l_sub2.png","description":"Ингредиенты: яблочный сок, виноградный сок\nСрок годности: 18 мес."},
+        {"id":"vita_1l_sub3","title":"Vita томат","image":"assets/images/vita/vita1l_sub3.png","description":"Ингредиенты: томатный сок\nСрок годности: 18 мес."},
+        {"id":"vita_1l_sub4","title":"Vita апельсин","image":"assets/images/vita/vita1l_sub4.png","description":"Ингредиенты: апельсиновый сок\nСрок годности: 18 мес."},
+        {"id":"vita_1l_sub5","title":"Vita мультифрукт","image":"assets/images/vita/vita1l_sub5.png","description":"Ингредиенты: апельсиновый, мандаринный, ананасовый, манговый, банан, лимонный, маракуй соки\nСрок годности: 18 мес."},
+        {"id":"vita_1l_sub6","title":"Vita ананас","image":"assets/images/vita/vita1l_sub6.png","description":"Ингредиенты: ананасовый сок\nСрок годности: 18 мес."},
+        {"id":"vita_1l_sub7","title":"Vita персик","image":"assets/images/vita/vita1l_sub7.png","description":"Ингредиенты: персиковое пюре\nСрок годности: 18 мес."},
+        {"id":"vita_1l_sub8","title":"Vita абрикос","image":"assets/images/vita/vita1l_sub8.png","description":"Ингредиенты: абрикосовый нектар\nСрок годности: 18 мес."},
+        {"id":"vita_1l_sub9","title":"Vita вишня-черешня","image":"assets/images/vita/vita1l_sub9.png","description":"Ингредиенты: вишнево-черешневое пюре\nСрок годности: 18 мес."},
+        {"id":"vita_1l_sub10","title":"Vita банан-клубника","image":"assets/images/vita/vita1l_sub10.png","description":"Ингредиенты: бананово-клубничное пюре\nСрок годности: 18 мес."},
+        {"id":"vita_1l_sub11","title":"Vita гранат","image":"assets/images/vita/vita1l_sub11.png","description":"Ингредиенты: гранатовый сок\nСрок годности: 18 мес."},
+        {"id":"vita_1l_sub12","title":"Vita манго","image":"assets/images/vita/vita1l_sub12.png","description":"Ингредиенты: манговое пюре\nСрок годности: 18 мес."},
+        {"id":"vita_1l_sub13","title":"Vita вишня","image":"assets/images/vita/vita1l_sub13.png","description":"Ингредиенты: вишневый сок\nСрок годности: 18 мес."}
+      ]
+    },
+    {
+      "id": "vita_premium_1l",
+      "title": "Vita Premium 1Л",
+      "image": "assets/images/vita_premium_1l.png",
+      "subs": [
+        {"id":"vita_premium_1l_sub1","title":"Vita яблоко","image":"assets/images/vita/vitapremium1l_sub1.png","description":"Ингредиенты: яблочный сок\nСрок годности: 24 мес."},
+        {"id":"vita_premium_1l_sub2","title":"Vita яблоко и виноград","image":"assets/images/vita/vitapremium1l_sub2.png","description":"Ингредиенты: яблочный сок, виноградный сок\nСрок годности: 24 мес."},
+        {"id":"vita_premium_1l_sub3","title":"Vita морковь-айва-яблоки","image":"assets/images/vita/vitapremium1l_sub3.png","description":"Ингредиенты: морковное пюре, айвовое пюре, яблочный сок\nСрок годности: 24 мес."},
+        {"id":"vita_premium_1l_sub4","title":"Vita морковь-яблоки","image":"assets/images/vita/vitapremium1l_sub4.png","description":"Ингредиенты: морковное пюре, яблочный сок\nСрок годности: 24 мес."},
+        {"id":"vita_premium_1l_sub5","title":"Vita морковь-тыква-яблоки","image":"assets/images/vita/vitapremium1l_sub5.png","description":"Ингредиенты: морковное пюре, тыквенное пюре, яблочный сок\nСрок годности: 24 мес."},
+        {"id":"vita_premium_1l_sub6","title":"Vita морковь-абрикос-яблоки","image":"assets/images/vita/vitapremium1l_sub6.png","description":"Ингредиенты: морковное пюре, абрикосовое пюре, яблочный сок\nСрок годности: 24 мес."},
+        {"id":"vita_premium_1l_sub7","title":"Vita морковь-персик-яблоки","image":"assets/images/vita/vitapremium1l_sub7.png","description":"Ингредиенты: морковное пюре, персиковое пюре, яблочный сок\nСрок годности: 24 мес."},
+        {"id":"vita_premium_1l_sub8","title":"Vita томат","image":"assets/images/vita/vitapremium1l_sub8.png","description":"Ингредиенты: томатный сок\nСрок годности: 24 мес."},
+        {"id":"vita_premium_1l_sub9","title":"Vita апельсин","image":"assets/images/vita/vitapremium1l_sub9.png","description":"Ингредиенты: апельсиновый сок\nСрок годности: 24 мес."},
+        {"id":"vita_premium_1l_sub10","title":"Vita мультифрукт","image":"assets/images/vita/vitapremium1l_sub10.png","description":"Ингредиенты: апельсиновый, мандаринный, ананасовый, манговый, банан, лимонный, маракуй соки\nСрок годности: 24 мес."},
+        {"id":"vita_premium_1l_sub11","title":"Vita гранат","image":"assets/images/vita/vitapremium1l_sub11.png","description":"Ингредиенты: гранатовый сок\nСрок годности: 18 мес."},
+        {"id":"vita_premium_1l_sub12","title":"Vita персик","image":"assets/images/vita/vitapremium1l_sub12.png","description":"Ингредиенты: персиковое пюре\nСрок годности: 24 мес."},
+        {"id":"vita_premium_1l_sub13","title":"Vita ананас","image":"assets/images/vita/vitapremium1l_sub13.png","description":"Ингредиенты: ананасовый сок\nСрок годности: 24 мес."},
+        {"id":"vita_premium_1l_sub14","title":"Vita абрикос","image":"assets/images/vita/vitapremium1l_sub14.png","description":"Ингредиенты: абрикосовое пюре\nСрок годности: 24 мес."},
+        {"id":"vita_premium_1l_sub15","title":"Vita вишня","image":"assets/images/vita/vitapremium1l_sub15.png","description":"Ингредиенты: вишневый сок\nСрок годности: 24 мес."},
+        {"id":"vita_premium_1l_sub16","title":"Vita вишня-черешня","image":"assets/images/vita/vitapremium1l_sub16.png","description":"Ингредиенты: вишнево-черешневый сок\nСрок годности: 24 мес."}
+      ]
+    },
+    {
+      "id": "vita_fruit_cans",
+      "title": "Vita Фруктовые консервы",
+      "image": "assets/images/vita_fruit_cans.jpg",
+      "subs": [
+        {"id":"vita_fruit_cans_sub1","title":"Vita черная смородина","image":"assets/images/vita/vitafruktovyekonservy_sub1.png","description":"Ингредиенты: черная смородина\nСрок годности: 24 мес."},
+        {"id":"vita_fruit_cans_sub2","title":"Vita клубника","image":"assets/images/vita/vitafruktovyekonservy_sub2.png","description":"Ингредиенты: клубника\nСрок годности: 24 мес."},
+        {"id":"vita_fruit_cans_sub3","title":"Vita малина","image":"assets/images/vita/vitafruktovyekonservy_sub3.png","description":"Ингредиенты: малина\nСрок годности: 24 мес."},
+        {"id":"vita_fruit_cans_sub4","title":"Vita грецкий орех","image":"assets/images/vita/vitafruktovyekonservy_sub4.png","description":"Ингредиенты: грецкий орех\nСрок годности: 24 мес."},
+        {"id":"vita_fruit_cans_sub5","title":"Vita вишня с косточками","image":"assets/images/vita/vitafruktovyekonservy_sub5.png","description":"Ингредиенты: вишня с косточками\nСрок годности: 24 мес."},
+        {"id":"vita_fruit_cans_sub6","title":"Vita черешня с косточками","image":"assets/images/vita/vitafruktovyekonservy_sub6.png","description":"Ингредиенты: черешня с косточками\nСрок годности: 24 мес."},
+        {"id":"vita_fruit_cans_sub7","title":"Vita айва","image":"assets/images/vita/vitafruktovyekonservy_sub7.png","description":"Ингредиенты: айва\nСрок годности: 24 мес."},
+        {"id":"vita_fruit_cans_sub8","title":"Vita Вишня (кислая), без косточек","image":"assets/images/vita/vitafruktovyekonservy_sub8.png","description":"Ингредиенты: вишня\nСрок годности: 24 мес."},
+        {"id":"vita_fruit_cans_sub9","title":"Vita Персик","image":"assets/images/vita/vitafruktovyekonservy_sub9.png","description":"Ингредиенты: Персик\nСрок годности: 24 мес."},
+        {"id":"vita_fruit_cans_sub10","title":"Vita абрикос","image":"assets/images/vita/vitafruktovyekonservy_sub10.png","description":"Ингредиенты: абрикос\nСрок годности: 24 мес."},
+        {"id":"vita_fruit_cans_sub11","title":"Vita слива","image":"assets/images/vita/vitafruktovyekonservy_sub11.png","description":"Ингредиенты: слива\nСрок годности: 24 мес."},
+        {"id":"vita_fruit_cans_sub12","title":"Кислая вишня в соку","image":"assets/images/vita/vitafruktovyekonservy_sub12.png","description":"Ингредиенты: вишня\nСрок годности: 24 мес."}
+      ]
+    },
+    {
+      "id": "vita_jam",
+      "title": "Vita Джем",
+      "image": "assets/images/vita_jam.png",
+      "subs": [
+        {"id":"vita_jam_sub1","title":"Vita абрикос","image":"assets/images/vita/vitadzhem_sub1.png","description":"Ингредиенты: абрикос\nСрок годности: 24 мес."},
+        {"id":"vita_jam_sub2","title":"Vita яблоко","image":"assets/images/vita/vitadzhem_sub2.png","description":"Ингредиенты: яблоко\nСрок годности: 24 мес."},
+        {"id":"vita_jam_sub3","title":"Vita слива","image":"assets/images/vita/vitadzhem_sub3.png","description":"Ингредиенты: слива\nСрок годности: 24 мес."},
+        {"id":"vita_jam_sub4","title":"Vita персик","image":"assets/images/vita/vitadzhem_sub4.png","description":"Ингредиенты: персик\nСрок годности: 24 мес."},
+        {"id":"vita_jam_sub5","title":"Vita фрукты-ягоды","image":"assets/images/vita/vitadzhem_sub5.png","description":"Ингредиенты: фрукты, ягоды\nСрок годности: 24 мес."},
+        {"id":"vita_jam_sub6","title":"Vita клубника","image":"assets/images/vita/vitadzhem_sub6.png","description":"Ингредиенты: клубника\nСрок годности: 24 мес."},
+        {"id":"vita_jam_sub7","title":"Vita айва","image":"assets/images/vita/vitadzhem_sub7.png","description":"Ингредиенты: айва\nСрок годности: 24 мес."},
+        {"id":"vita_jam_sub8","title":"Vita черная смородина","image":"assets/images/vita/vitadzhem_sub8.png","description":"Ингредиенты: смородина\nСрок годности: 24 мес."},
+        {"id":"vita_jam_sub9","title":"Vita вишня","image":"assets/images/vita/vitadzhem_sub9.png","description":"Ингредиенты: вишня\nСрок годности: 24 мес."}
+      ]
+    },
+    {
+      "id": "vita_premium_jam",
+      "title": "Vita Premium Джем",
+      "image": "assets/images/vita_premium_jam.jpg",
+      "subs": [
+        {"id":"vita_premium_jam_sub1","title":"Vita фрукты-ягоды","image":"assets/images/vita/vitapremiumdzhem_sub1.png","description":"Ингредиенты: фрукты, ягоды\nСрок годности: 24 мес."},
+        {"id":"vita_premium_jam_sub2","title":"Vita абрикос","image":"assets/images/vita/vitapremiumdzhem_sub2.png","description":"Ингредиенты: абрикос\nСрок годности: 24 мес."},
+        {"id":"vita_premium_jam_sub3","title":"Vita клубника","image":"assets/images/vita/vitapremiumdzhem_sub3.png","description":"Ингредиенты: клубника\nСрок годности: 24 мес."},
+        {"id":"vita_premium_jam_sub4","title":"Vita апельсин","image":"assets/images/vita/vitapremiumdzhem_sub4.png","description":"Ингредиенты: апельсин\nСрок годности: 24 мес."},
+        {"id":"vita_premium_jam_sub5","title":"Vita персик-манго","image":"assets/images/vita/vitapremiumdzhem_sub5.png","description":"Ингредиенты: персик, манго\nСрок годности: 24 мес."},
+        {"id":"vita_premium_jam_sub6","title":"Vita слива","image":"assets/images/vita/vitapremiumdzhem_sub6.png","description":"Ингредиенты: слива\nСрок годности: 24 мес."}
+      ]
+    },
+    {
+      "id": "vita_veg_cans",
+      "title": "Vita Овощные консервы",
+      "image": "assets/images/vita_veg_cans.png",
+      "subs": [
+        {"id":"vita_veg_cans_sub1","title":"Vita маринованные огурцы","image":"assets/images/vita/vitaovoschnyekonservy_sub1.png","description":"Ингредиенты: огурцы\nСрок годности: 24 мес."},
+        {"id":"vita_veg_cans_sub2","title":"Vita маринованные огурцы 3-6 см","image":"assets/images/vita/vitaovoschnyekonservy_sub2.png","description":"Ингредиенты: огурцы\nСрок годности: 24 мес."},
+        {"id":"vita_veg_cans_sub3","title":"Vita патиссоны маринованные","image":"assets/images/vita/vitaovoschnyekonservy_sub3.png","description":"Ингредиенты: патиссоны\nСрок годности: 24 мес."},
+        {"id":"vita_veg_cans_sub4","title":"Vita томаты в соку","image":"assets/images/vita/vitaovoschnyekonservy_sub4.png","description":"Ингредиенты: томаты\nСрок годности: 24 мес."},
+        {"id":"vita_veg_cans_sub5","title":"Vita томаты мариновынные","image":"assets/images/vita/vitaovoschnyekonservy_sub5.png","description":"Ингредиенты: томаты\nСрок годности: 24 мес."},
+        {"id":"vita_veg_cans_sub6","title":"Vita томаты черри","image":"assets/images/vita/vitaovoschnyekonservy_sub6.png","description":"Ингредиенты: томаты\nСрок годности: 24 мес."},
+        {"id":"vita_veg_cans_sub7","title":"Vita томатная паста","image":"assets/images/vita/vitaovoschnyekonservy_sub7.png","description":"Ингредиенты: томаты\nСрок годности: 24 мес."},
+        {"id":"vita_veg_cans_sub8","title":"Vita зелёный горошек","image":"assets/images/vita/vitaovoschnyekonservy_sub8.png","description":"Ингредиенты: горошек\nСрок годности: 24 мес."},
+        {"id":"vita_veg_cans_sub9","title":"Vita зелёный горошек (ж.б.)","image":"assets/images/vita/vitaovoschnyekonservy_sub9.png","description":"Ингредиенты: горошек\nСрок годности: 48 мес."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "categories": [
+    {
+      "id":"boom_033l",
+      "title":"BOOM! 0.33L",
+      "image":"assets/images/boom_logo.png",
+      "subs":[
+        {"id":"boom_033l_sub1","title":"Boom cola-zero","image":"assets/images/boom/boom_033l_sub1.png","description":"Ингредиенты:\nСрок годности: 12 мес."},
+        {"id":"boom_033l_sub2","title":"Boom cola","image":"assets/images/boom/boom_033l_sub2.png","description":"Ингредиенты:\nСрок годности: 12 мес."},
+        {"id":"boom_033l_sub3","title":"Boom pomegranate","image":"assets/images/boom/boom_033l_sub3.png","description":"Ингредиенты:\nСрок годности: 12 мес."},
+        {"id":"boom_033l_sub4","title":"Boom orange","image":"assets/images/boom/boom_033l_sub4.png","description":"Ингредиенты:\nСрок годности: 12 мес."},
+        {"id":"boom_033l_sub5","title":"Boom strawberry","image":"assets/images/boom/boom_033l_sub5.png","description":"Ингредиенты:\nСрок годности: 12 мес."},
+        {"id":"boom_033l_sub6","title":"Boom mojito-lemon","image":"assets/images/boom/boom_033l_sub6.png","description":"Ингредиенты:\nСрок годности: 12 мес."}
+      ]
+    }
+  ]
+}

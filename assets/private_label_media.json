@@ -1,0 +1,26 @@
+[
+  { "url": "assets/images/cert_01.png", "type": "cert"},
+  { "url": "assets/images/cert_02.png", "type": "cert"},
+  { "url": "assets/images/cert_03.png", "type": "cert"},
+  { "url": "assets/images/cert_04.png", "type": "cert"},
+  { "url": "assets/images/cert_05.png", "type": "cert"},
+  { "url": "assets/images/cert_06.png", "type": "cert"},
+  { "url": "assets/images/cert_07.png", "type": "cert"},
+  { "url": "assets/images/cert_08.png", "type": "cert"},
+
+  { "url": "assets/images/pack_01.png", "type": "pack"},
+  { "url": "assets/images/pack_02.png", "type": "pack"},
+  { "url": "assets/images/pack_03.png", "type": "pack"},
+  { "url": "assets/images/pack_04.png", "type": "pack"},
+  { "url": "assets/images/pack_05.png", "type": "pack"},
+  { "url": "assets/images/pack_06.png", "type": "pack"},
+
+  {
+    "media":
+      {
+        "type": "video",
+        "url": "assets/videos/ycee6slmj7.mp4",
+        "thumbnail": "assets/images/3n8ruo2uen.jpg"
+      }
+  }
+]

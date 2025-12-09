@@ -1,0 +1,42 @@
+{
+  "categories": [
+    {
+      "id":"vitababy_purees",
+      "title":"Vita Baby Purees",
+      "image":"assets/images/vitababy_purees.jpg",
+      "subs":[
+        {"id":"vitababy_purees_sub1","title":"Vita Baby персик со сливками","image":"assets/images/vitababy/vitababy_purees_sub1.png","description":"Ингредиенты: персиковое пюре, сливки\nСрок годности: 24 мес."},
+        {"id":"vitababy_purees_sub2","title":"Vita Baby яблоко-абрикос со сливками","image":"assets/images/vitababy/vitababy_purees_sub2.png","description":"Ингредиенты: яблочное и абрикосовое пюре, сливки\nСрок годности: 24 мес."},
+        {"id":"vitababy_purees_sub3","title":"Vita Baby яблоко со сливками","image":"assets/images/vitababy/vitababy_purees_sub3.png","description":"Ингредиенты: яблочное пюре, сливки\nСрок годности: 24 мес."},
+        {"id":"vitababy_purees_sub4","title":"Vita Baby яблоко","image":"assets/images/vitababy/vitababy_purees_sub4.png","description":"Ингредиенты: яблочное пюре\nСрок годности: 24 мес."},
+        {"id":"vitababy_purees_sub5","title":"Vita Baby морковь-яблоко-тыква","image":"assets/images/vitababy/vitababy_purees_sub5.png","description":"Ингредиенты: морковное, яблочное и тыквенное пюре\nСрок годности: 24 мес."},
+        {"id":"vitababy_purees_sub6","title":"Vita Baby груша","image":"assets/images/vitababy/vitababy_purees_sub6.png","description":"Ингредиенты: грушевое пюре\nСрок годности: 24 мес."},
+        {"id":"vitababy_purees_sub7","title":"Vita Baby слива","image":"assets/images/vitababy/vitababy_purees_sub7.png","description":"Ингредиенты: сливовое пюре\nСрок годности: 24 мес."},
+        {"id":"vitababy_purees_sub8","title":"Vita Baby яблоко-груша","image":"assets/images/vitababy/vitababy_purees_sub8.png","description":"Ингредиенты: яблочно-грушевое пюре\nСрок годности: 24 мес."},
+        {"id":"vitababy_purees_sub9","title":"Vita Baby персик","image":"assets/images/vitababy/vitababy_purees_sub9.png","description":"Ингредиенты: персиковое пюре\nСрок годности: 24 мес."},
+        {"id":"vitababy_purees_sub10","title":"Vita Baby тыква-яблоко","image":"assets/images/vitababy/vitababy_purees_sub10.png","description":"Ингредиенты: яблочное и тыквенное пюре\nСрок годности: 24 мес."},
+        {"id":"vitababy_purees_sub11","title":"Vita Baby морковь-яблоко","image":"assets/images/vitababy/vitababy_purees_sub11.png","description":"Ингредиенты: морковно-яблочное пюре\nСрок годности: 24 мес."},
+        {"id":"vitababy_purees_sub12","title":"Vita Baby яблоко-абрикос","image":"assets/images/vitababy/vitababy_purees_sub12.png","description":"Ингредиенты: яблочно-абрикосовое пюре\nСрок годности: 24 мес."},
+        {"id":"vitababy_purees_sub13","title":"Vita Baby морковь","image":"assets/images/vitababy/vitababy_purees_sub13.png","description":"Ингредиенты: морковное пюре\nСрок годности: 24 мес."},
+        {"id":"vitababy_purees_sub14","title":"Vita Baby яблоко-банан","image":"assets/images/vitababy/vitababy_purees_sub14.png","description":"Ингредиенты: яблочно-банановое пюре\nСрок годности: 24 мес."}
+      ]
+    },
+    {
+      "id":"vitababy_juices",
+      "title":"Vita Baby Juices",
+      "image":"assets/images/vitababy_juices.jpg",
+      "subs":[
+        {"id":"vitababy_juices_sub1","title":"Vita baby яблоко-виноград","image":"assets/images/vitababy/vitababy_juices_sub1.png","description":"Ингредиенты: яблочный сок, виноградный сок\nСрок годности: 24 мес."},
+        {"id":"vitababy_juices_sub2","title":"Vita baby яблоко","image":"assets/images/vitababy/vitababy_juices_sub2.png","description":"Ингредиенты: яблочный сок\nСрок годности: 24 мес."},
+        {"id":"vitababy_juices_sub3","title":"Vita baby морковь","image":"assets/images/vitababy/vitababy_juices_sub3.png","description":"Ингредиенты: морковный сок\nСрок годности: 24 мес."},
+        {"id":"vitababy_juices_sub4","title":"Vita baby персик","image":"assets/images/vitababy/vitababy_juices_sub4.png","description":"Ингредиенты: персиковое пюре\nСрок годности: 24 мес."},
+        {"id":"vitababy_juices_sub5","title":"Vita baby слива","image":"assets/images/vitababy/vitababy_juices_sub5.png","description":"Ингредиенты: сливовое пюре\nСрок годности: 24 мес."},
+        {"id":"vitababy_juices_sub6","title":"Vita baby яблоко-морковь","image":"assets/images/vitababy/vitababy_juices_sub6.png","description":"Ингредиенты: яблоко и морковное пюре\nСрок годности: 24 мес."},
+        {"id":"vitababy_juices_sub7","title":"Vita baby абрикос","image":"assets/images/vitababy/vitababy_juices_sub7.png","description":"Ингредиенты: абрикосовое пюре\nСрок годности: 24 мес."},
+        {"id":"vitababy_juices_sub8","title":"Vita baby яблоко-шиповник","image":"assets/images/vitababy/vitababy_juices_sub8.png","description":"Ингредиенты: яблоко-шиповниковый сок\nСрок годности: 24 мес."},
+        {"id":"vitababy_juices_sub9","title":"Vita baby слива-персик","image":"assets/images/vitababy/vitababy_juices_sub9.png","description":"Ингредиенты: персиковые-сливовое пюре\nСрок годности: 24 мес."},
+        {"id":"vitababy_juices_sub10","title":"Vita яблоко-вишня","image":"assets/images/vitababy/vitababy_juices_sub10.png","description":"Ингредиенты: яблоко-вишневый сок\nСрок годности: 24 мес."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "categories": [
+    {
+      "id": "naturalis_0200",
+      "title": "Naturalis 0.200L",
+      "image": "assets/images/naturalis_0200.jpg",
+      "subs": [
+        {"id":"naturalis_0200_sub1","title":"Naturalis яблоко","image":"assets/images/naturalis/naturalis_0200_sub1.png","description":"Ингредиенты: яблочный сок\nСрок годности: 18 мес."},
+        {"id":"naturalis_0200_sub2","title":"Naturalis яблоко-виноград","image":"assets/images/naturalis/naturalis_0200_sub2.png","description":"Ингредиенты: яблочный сок, виноградный сок\nСрок годности: 18 мес."},
+        {"id":"naturalis_0200_sub3","title":"Naturalis персик","image":"assets/images/naturalis/naturalis_0200_sub3.png","description":"Ингредиенты: персиковое пюре\nСрок годности: 18 мес."},
+        {"id":"naturalis_0200_sub4","title":"Naturalis яблоко-ананас","image":"assets/images/naturalis/naturalis_0200_sub4.png","description":"Ингредиенты: яблочный сок, ананасовый сок\nСрок годности: 18 мес."},
+        {"id":"naturalis_0200_sub5","title":"Naturalis морковь-яблоко","image":"assets/images/naturalis/naturalis_0200_sub5.png","description":"Ингредиенты: пюре морковное, яблочный сок,\nСрок годности: 18 мес."},
+        {"id":"naturalis_0200_sub6","title":"Naturalis мультифрукт","image":"assets/images/naturalis/naturalis_0200_sub6.png","description":"Ингредиенты: апельсин, ананас, манго, банан, яблоко, абрикосовое пюре\nСрок годности: 18 мес."},
+        {"id":"naturalis_0200_sub7","title":"Naturalis яблоко-малина","image":"assets/images/naturalis/naturalis_0200_sub7.png","description":"Ингредиенты: яблочный сок, малиновый сок\nСрок годности: 12 мес."},
+        {"id":"naturalis_0200_sub8","title":"Naturalis персик-манго","image":"assets/images/naturalis/naturalis_0200_sub8.png","description":"Ингредиенты: персиковый сок, манговый сок\nСрок годности: 12 мес."},
+        {"id":"naturalis_0200_sub9","title":"Naturalis яблоко-черная смородина","image":"assets/images/naturalis/naturalis_0200_sub9.png","description":"Ингредиенты: яблоко-черносмородиновый сок\nСрок годности: 12 мес."},
+        {"id":"naturalis_0200_sub10","title":"Naturalis апельсин","image":"assets/images/naturalis/naturalis_0200_sub10.png","description":"Ингредиенты: апельсиновый сок\nСрок годности: 12 мес."}
+      ]
+    },
+    {
+      "id": "naturalis_1l",
+      "title": "Naturalis 1L",
+      "image": "assets/images/naturalis/naturalis_1l.png",
+      "subs": [
+        {"id":"naturalis_1l_sub1","title":"Naturalis слива","image":"assets/images/naturalis/naturalis_1l_sub1.png","description":"Ингредиенты: сливовый сок\nСрок годности: 18 мес."},
+        {"id":"naturalis_1l_sub2","title":"Naturalis лесные ягоды","image":"assets/images/naturalis/naturalis_1l_sub2.png","description":"Ингредиенты: яблоко, малина, черника, чёрная смородина пюре\nСрок годности: 12 мес."},
+        {"id":"naturalis_1l_sub3","title":"Naturalis яблоко-виноград","image":"assets/images/naturalis/naturalis_1l_sub3.png","description":"Ингредиенты: яблоко-красный виноградный сок\nСрок годности: 12 мес."},
+        {"id":"naturalis_1l_sub4","title":"Naturalis яблоко-клюква","image":"assets/images/naturalis/naturalis_1l_sub4.png","description":"Ингредиенты: яблоко-клюквеный сок\nСрок годности: 12 мес."},
+        {"id":"naturalis_1l_sub5","title":"Naturalis яблоко-черная смородина","image":"assets/images/naturalis/naturalis_1l_sub4.png","description":"Ингредиенты: яблоко-черносмородиновый сок\nСрок годности: 12 мес."},
+        {"id":"naturalis_1l_sub6","title":"Naturalis вишня-черешня-клубника","image":"assets/images/naturalis/naturalis_1l_sub4.png","description":"Ингредиенты: вишневое пюре, клубничное пюре, черешневое пюре\nСрок годности: 12 мес."},
+        {"id":"naturalis_1l_sub7","title":"Naturalis гранат-вишня","image":"assets/images/naturalis/naturalis_1l_sub4.png","description":"Ингредиенты: гранатовый сок, вишневое пюре\nСрок годности: 12 мес."},
+        {"id":"naturalis_1l_sub8","title":"Naturalis лимон-мята","image":"assets/images/naturalis/naturalis_1l_sub4.png","description":"Ингредиенты: лимонный сок\nСрок годности: 12 мес."},
+        {"id":"naturalis_1l_sub9","title":"Naturalis апельсин","image":"assets/images/naturalis/naturalis_1l_sub4.png","description":"Ингредиенты: апельсиновый сок\nСрок годности: 12 мес."},
+        {"id":"naturalis_1l_sub10","title":"Naturalis тропик","image":"assets/images/naturalis/naturalis_1l_sub4.png","description":"Ингредиенты: персиковое пюре, ананасовый сок, банан, апельсиновый сок, манго пюре\nСрок годности: 12 мес."},
+        {"id":"naturalis_1l_sub11","title":"Naturalis манго-персик","image":"assets/images/naturalis/naturalis_1l_sub4.png","description":"Ингредиенты: персиковый нектар, манго нектар\nСрок годности: 12 мес."},
+        {"id":"naturalis_1l_sub12","title":"Naturalis томат","image":"assets/images/naturalis/naturalis_1l_sub4.png","description":"Ингредиенты: томатный сок\nСрок годности: 18 мес."},
+        {"id":"naturalis_1l_sub13","title":"Naturalis мультифрукт","image":"assets/images/naturalis/naturalis_1l_sub4.png","description":"Ингредиенты: абрикосовое пюре, ананасовый сок, манговое пюре, банан, апельсиновый сок, яблочный сок\nСрок годности: 18 мес."},
+        {"id":"naturalis_1l_sub14","title":"Naturalis яблоко-вишня","image":"assets/images/naturalis/naturalis_1l_sub4.png","description":"Ингредиенты: яблочный сок, вишневый сок\nСрок годности: 18 мес."},
+        {"id":"naturalis_1l_sub15","title":"Naturalis яблоко-абрикос","image":"assets/images/naturalis/naturalis_1l_sub4.png","description":"Ингредиенты: яблочный сок, абрикосовое пюре\nСрок годности: 18 мес."},
+        {"id":"naturalis_1l_sub16","title":"Naturalis яблоко-ананас","image":"assets/images/naturalis/naturalis_1l_sub4.png","description":"Ингредиенты: яблочный сок, ананасовый сок\nСрок годности: 18 мес."},
+        {"id":"naturalis_1l_sub17","title":"Naturalis яблоко-груша","image":"assets/images/naturalis/naturalis_1l_sub4.png","description":"Ингредиенты: яблочный сок, грушевое пюре\nСрок годности: 18 мес."},
+        {"id":"naturalis_1l_sub18","title":"Naturalis персик","image":"assets/images/naturalis/naturalis_1l_sub4.png","description":"Ингредиенты: персиковое пюре\nСрок годности: 18 мес."},
+        {"id":"naturalis_1l_sub19","title":"Naturalis яблоко","image":"assets/images/naturalis/naturalis_1l_sub4.png","description":"Ингредиенты: яблочный сок\nСрок годности: 18 мес."},
+        {"id":"naturalis_1l_sub20","title":"Naturalis яблоко-виноград","image":"assets/images/naturalis/naturalis_1l_sub4.png","description":"Ингредиенты: яблочный сок, виноградный сок\nСрок годности: 18 мес."},
+        {"id":"naturalis_1l_sub21","title":"Naturalis овощной","image":"assets/images/naturalis/naturalis_1l_sub4.png","description":"Ингредиенты: томатный сок, пюре из сладкого перца, морковное пюре\nСрок годности: 18 мес."}
+      ]
+    },
+    {
+      "id": "naturalis_2l",
+      "title": "Naturalis 2L",
+      "image": "assets/images/naturalis_2l.jpg",
+      "subs": [
+        {"id":"naturalis_2l_sub1","title":"Naturalis томат","image":"assets/images/naturalis/naturalis_2l_sub1.png","description":"Ингредиенты: томатный сок\nСрок годности: 18 мес."},
+        {"id":"naturalis_2l_sub2","title":"Naturalis яблоко","image":"assets/images/naturalis/naturalis_2l_sub2.png","description":"Ингредиенты: яблочный сок\nСрок годности: 18 мес."},
+        {"id":"naturalis_2l_sub3","title":"Naturalis яблоко-виноград","image":"assets/images/naturalis/naturalis_2l_sub2.png","description":"Ингредиенты: яблочный сок, виноградный сок\nСрок годности: 18 мес."},
+        {"id":"naturalis_2l_sub4","title":"Naturalis яблоко-абрикос","image":"assets/images/naturalis/naturalis_2l_sub2.png","description":"Ингредиенты: яблочный сок, абрикосовое пюре\nСрок годности: 18 мес."},
+        {"id":"naturalis_2l_sub5","title":"Naturalis персик","image":"assets/images/naturalis/naturalis_2l_sub2.png","description":"Ингредиенты: персиковые пюре\nСрок годности: 18 мес."},
+        {"id":"naturalis_2l_sub6","title":"Naturalis мультифрукт","image":"assets/images/naturalis/naturalis_2l_sub2.png","description":"Ингредиенты: апельсиновый сок, ананасовый сок, банан, яблочный сок, манго пюре, абрикосовое пюре\nСрок годности: 18 мес."},
+        {"id":"naturalis_2l_sub7","title":"Naturalis персик-манго","image":"assets/images/naturalis/naturalis_2l_sub2.png","description":"Ингредиенты: персиковое пюре, манго пюре\nСрок годности: 12 мес."},
+        {"id":"naturalis_2l_sub8","title":"Naturalis тропик","image":"assets/images/naturalis/naturalis_2l_sub2.png","description":"Ингредиенты: персиковое пюре, апельсиновый сок, ананасовый сок, банан, манго пюре\nСрок годности: 12 мес."}
+      ]
+    }
+  ]
+}

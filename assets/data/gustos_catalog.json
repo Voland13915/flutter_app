@@ -1,0 +1,28 @@
+{
+  "categories": [
+    {
+      "id":"gustos_1l",
+      "title":"GUSTOS 1L",
+      "image":"assets/images/gustos_1l.jpg",
+      "subs":[
+        {"id":"gustos_1l_sub1","title":"Gustos мультифрукт","image":"assets/images/gustos/gustos_1l_sub1.png","description":"Ингредиенты: апельсин, ананас, манго, банан, яблоко, абрикос соки и пюре\nСрок годности: 12 мес."},
+        {"id":"gustos_1l_sub2","title":"Gustos яблоко-гранат","image":"assets/images/gustos/gustos_1l_sub2.png","description":"Ингредиенты: яблоко-гранатовый сок\nСрок годности: 12 мес."},
+        {"id":"gustos_1l_sub3","title":"Gustos яблоко-виноград","image":"assets/images/gustos/gustos_1l_sub3.png","description":"Ингредиенты: яблоко-виноградный сок\nСрок годности: 12 мес."},
+        {"id":"gustos_1l_sub4","title":"Gustos апельсин","image":"assets/images/gustos/gustos_1l_sub4.png","description":"Ингредиенты: апельсиновый сок\nСрок годности: 12 мес."},
+        {"id":"gustos_1l_sub5","title":"Gustos яблоко-вишня","image":"assets/images/gustos/gustos_1l_sub5.png","description":"Ингредиенты: яблоко-вишневый сок\nСрок годности: 12 мес."},
+        {"id":"gustos_1l_sub6","title":"Gustos яблоко-манго-ананас","image":"assets/images/gustos/gustos_1l_sub6.png","description":"Ингредиенты: яблоко, манго, ананасовый сок\nСрок годности: 12 мес."}
+      ]
+    },
+    {
+      "id":"gustos_2l",
+      "title":"GUSTOS 2L",
+      "image":"assets/images/gustos_2l.jpg",
+      "subs":[
+        {"id":"gustos_2l_sub1","title":"Gustos мультифрукт","image":"assets/images/gustos/gustos_2l_sub1.png","description":"Ингредиенты: апельсин, ананас, манго, банан, яблоко, абрикос соки и пюре\nСрок годности: 12 мес."},
+        {"id":"gustos_2l_sub2","title":"Gustos яблоко-гранат","image":"assets/images/gustos/gustos_2l_sub2.png","description":"Ингредиенты: яблоко-гранатовый сок\nСрок годности: 12 мес."},
+        {"id":"gustos_2l_sub3","title":"Gustos яблоко-виноград","image":"assets/images/gustos/gustos_2l_sub3.png","description":"Ингредиенты: яблоко-виноградный сок\nСрок годности: 12 мес."},
+        {"id":"gustos_2l_sub4","title":"Gustos апельсин","image":"assets/images/gustos/gustos_2l_sub4.png","description":"Ингредиенты: апельсиновый сок\nСрок годности: 12 мес."}
+      ]
+    }
+  ]
+}
